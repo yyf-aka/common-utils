@@ -1,11 +1,28 @@
 {
-  "name": "utils",
+  "name": "@yyf-aka/common-utils",
   "version": "1.0.0",
-  "description": "",
+  "description": "Common validation utilities",
   "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yyf-aka/common-utils.git"
+  },
+  "keywords": [
+    "utils",
+    "validation",
+    "common"
+  ],
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  }
 }
